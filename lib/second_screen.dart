@@ -11,7 +11,7 @@ class SecondScreen extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text('Hola mundo', style: TextStyle(fontSize: 20, color: Colors.blue)),
+            Text('aprendiendo widget,text,column,row,stack y conteiner', style: TextStyle(fontSize: 20, color: Colors.blue)),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [Text('A'), Text('B')],
