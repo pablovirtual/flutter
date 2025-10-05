@@ -1,4 +1,6 @@
+
 import 'package:flutter/material.dart';
+import 'second_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -72,11 +74,22 @@ class _MyHomePageState extends State<MyHomePage> {
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-          children: const <Widget>[
-            Text('Hello Word'),
+          children: <Widget>[
+            const Text('Hello Word:'),
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => SecondScreen()),
+                );
+              },
+              child: const Text('Ir a segunda pantalla'),
+            ),
           ],
         ),
       ),
     );
   }
 }
+
